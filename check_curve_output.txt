@@ -1,0 +1,37 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+PASS p prime (PARI isprime, proven)
+PASS n prime (proven)
+PASS p = 7 mod 12 (p=1 mod 3 -> GLV exists; p=3 mod 4 -> sqrt by exponentiation)
+PASS G on curve
+PASS n*G = infinity (own affine code)
+PASS (n-1)*G = -G
+PASS ellcard(E) == n  (PARI; for j=0 this uses the CM formula)
+PASS Hasse: n is the only multiple of n in [p+1-2sqrt(p), p+1+2sqrt(p)] -> #E = n, cofactor 1
+PASS 8 random points killed by n
+PASS beta^3 = 1, beta != 1 (mod p)
+PASS lambda^3 = 1, lambda != 1 (mod n)
+PASS lambda*G == (beta*Gx, Gy) on the points (not just as numbers)
+PASS lambda*Q == (beta*Qx, Qy) for a random point (Lean covers scalars, not points)
+PASS GLV split of 20,000 random scalars: both halves <= 192 bits (own lattice reduction) (max bits 192; det=n)
+trace t = 11610680566103706879639406562358587803765324732310940482191 (193 bits)
+4p = t^2 + 3 v^2 with v = 2756817100539413827891894226366311444892308428587373936637
+
+Six j=0 twists (orders p+1-t_i from the CM relation 4p = t^2 + 3v^2 -- own derivation, no point counting); small-prime content (<2^24) = bits an invalid-curve / small-subgroup attack can learn per unchecked key
+ twist 0: trace =(this curve) order 384b, small primes=[], small-part=0.0 bits, remaining cofactor 384 bits, prime? True
+ twist 1: trace  order 385b, small primes=[(3, 1)], small-part=1.6 bits, remaining cofactor 383 bits, prime? True
+ twist 2: trace  order 384b, small primes=[(3, 2), (7, 2), (13, 1), (31, 1), (37, 1), (10453, 1)], small-part=36.0 bits, remaining cofactor 348 bits, prime? False
+ twist 3: trace  order 385b, small primes=[(8485891, 1)], small-part=23.0 bits, remaining cofactor 361 bits, prime? False
+ twist 4: trace  order 384b, small primes=[(2, 2), (3, 1), (7, 1), (6763, 1), (22153, 1)], small-part=33.6 bits, remaining cofactor 351 bits, prime? True
+ twist 5: trace  order 385b, small primes=[(2, 2), (19, 1), (6229957, 1)], small-part=28.8 bits, remaining cofactor 356 bits, prime? False
+PASS quadratic twist y^2=x^3-7 has order 2(p+1)-n
+PASS twist order = 3 * m with m prime (383 bits) m bits=383
+PASS n-1 = 2^4*3*167*q4*q5*q6 with every q prime
+PASS order of p mod n is n-1 (embedding degree n-1; MOV/Frey-Ruck infeasible)
+PASS j-invariant 0 (CM discriminant -3)
+Pollard rho ~ sqrt(pi*n/4) = 2^127.83 group ops for secp256k1
+Pollard rho ~ sqrt(pi*n/4) = 2^191.83 group ops for secp384k1
+ALL PASS
+
+real	0m2.044s
+user	0m1.915s
+sys	0m0.044s
