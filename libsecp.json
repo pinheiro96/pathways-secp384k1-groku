@@ -1,0 +1,5 @@
+{
+ "libsecp256k1_verify_ns": 24892.957333333332,
+ "libsecp256k1_sign_ns": 58711.877,
+ "coincurve": "21.0.0"
+}

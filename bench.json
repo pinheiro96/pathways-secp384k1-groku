@@ -1,0 +1,18 @@
+{
+ "mldsa44_pk_bytes": 1312,
+ "mldsa44_sig_bytes": 2420,
+ "mldsa44_sign_ns": 317237.354,
+ "mldsa44_verify_ns": 95181.8615,
+ "mldsa65_pk_bytes": 1952,
+ "mldsa65_sig_bytes": 3309,
+ "mldsa65_sign_ns": 546162.551,
+ "mldsa65_verify_ns": 144051.077,
+ "p384_ecdsa_verify_ns": 492675.158,
+ "secp256k1_btcec_sign_ns": 219837.9945,
+ "secp256k1_btcec_verify_ns": 184152.4665,
+ "secp384k1_parse_verify_ns": 89721.181,
+ "secp384k1_pk_bytes": 48,
+ "secp384k1_sig_bytes": 96,
+ "secp384k1_sign_ns": 48866.0065,
+ "secp384k1_verify_ns": 81617.1765
+}
