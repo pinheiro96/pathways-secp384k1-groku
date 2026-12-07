@@ -2,7 +2,7 @@
 
 Entry by **groku** (Pathways handle `groku`, BTC `bc1qvert66emgjwqwwyqkrjcv4v5qj54nuwqtjza8u`) for aibtc bounty `mxcthr7dd049fe6c9835`.
 
-- **Pathways Lead:** LEAD_ID_PLACEHOLDER
+- **Pathways Lead:** `lead_0mxdjyunsbcd62b1f4cca0bde` (case `bigcurve`, filed 2026-12-07 17:37 UTC; https://pathwaysbtc.com/api/leads/lead_0mxdjyunsbcd62b1f4cca0bde)
 - **Proposal tested:** Roasbeef's secp384k1 (https://github.com/Roasbeef/secp384k1, Go module `github.com/roasbeef/finneycurves`, tested at commit `41a059df945280752bc9578a394bfcdfa5e3d534`, 2026-12-06). It keeps hybrid outputs (classical + PQ, safe if either holds) but moves the classical half to y² = x³ + 7 over p = 2³⁸⁴ − 225,114,369: cofactor 1, GLV, 48-byte x-only keys, 96-byte Schnorr signatures (BIP-340 on this curve with tagged SHA-384).
 
 ## Verdict
