@@ -1,0 +1,2 @@
+64 Go signatures: 64 re-derived byte-for-byte by this Python code, 64 verify; tampered/s+n variants accepted: 0
+XCHECK PASS

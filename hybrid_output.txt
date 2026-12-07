@@ -1,0 +1,6 @@
+ML-DSA-44 hybrid: 4,254 WU (secp256k1 half) vs 4,302 WU (secp384k1 half): +48 WU (+1.13%)
+   verify: PQ 95.2 us + classical 24.9 us (libsecp256k1, C) = 120.1 us  vs  + 81.6 us (secp384k1, Go) = 176.8 us  -> +47% CPU; classical half 21% -> 46% of hybrid verify
+ML-DSA-65 hybrid: 5,783 WU (secp256k1 half) vs 5,831 WU (secp384k1 half): +48 WU (+0.83%)
+   verify: PQ 144.1 us + classical 24.9 us (libsecp256k1, C) = 168.9 us  vs  + 81.6 us (secp384k1, Go) = 225.7 us  -> +34% CPU; classical half 15% -> 36% of hybrid verify
+secp384k1 (Go, GLV) verify / libsecp256k1 (C) verify = 3.28x; same-language Go: secp384k1 81.6 us vs btcec secp256k1 184.2 us (btcec has no GLV-optimised verify; not a fair curve comparison)
+sign: secp384k1 48.9 us (Go), libsecp256k1 58.7 us (C), ML-DSA-44 317.2 us (Go)

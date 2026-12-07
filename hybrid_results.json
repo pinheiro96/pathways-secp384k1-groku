@@ -1,0 +1,32 @@
+{
+ "ML-DSA-44": {
+  "wu_256": 4254,
+  "wu_384": 4302,
+  "extra_wu": 48,
+  "extra_pct": 1.1283497884344147,
+  "pq_verify_us": 95.1818615,
+  "libsecp256k1_us": 24.89295733333333,
+  "btcec_go_us": 184.1524665,
+  "secp384k1_go_us": 81.6171765,
+  "hybrid_us_256lib": 120.07481883333332,
+  "hybrid_us_384": 176.799038,
+  "verify_increase_pct": 47.24072850395154,
+  "classical_share_256": 20.731205406093796,
+  "classical_share_384": 46.16381255422895
+ },
+ "ML-DSA-65": {
+  "wu_256": 5783,
+  "wu_384": 5831,
+  "extra_wu": 48,
+  "extra_pct": 0.8300190212692374,
+  "pq_verify_us": 144.051077,
+  "libsecp256k1_us": 24.89295733333333,
+  "btcec_go_us": 184.1524665,
+  "secp384k1_go_us": 81.6171765,
+  "hybrid_us_256lib": 168.94403433333332,
+  "hybrid_us_384": 225.6682535,
+  "verify_increase_pct": 33.575745595578425,
+  "classical_share_256": 14.73443997686153,
+  "classical_share_384": 36.166884457232705
+ }
+}
